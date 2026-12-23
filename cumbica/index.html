@@ -18,6 +18,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 @media (max-width:820px){body{grid-template-columns:1fr;grid-template-rows:auto 62vh;height:auto}}
 body.noaside{grid-template-columns:1fr}body.noaside>aside:first-of-type{display:none}@media (max-width:820px){body.noaside{grid-template-rows:100vh}}
+#nota{position:fixed;left:332px;bottom:10px;z-index:7;max-width:min(560px,calc(100vw - 680px));min-width:260px;background:rgba(255,255,255,.94);color:#3a4250;border:1px solid var(--line);border-left:3px solid #b3261e;border-radius:6px;padding:5px 9px;font-size:10.5px;line-height:1.35;box-shadow:0 1px 4px rgba(0,0,0,.08)}#nota b{color:#1d2430}body.noaside #nota,body:has(#t3:not([hidden])) #nota{left:12px}body:has(#t3:not([hidden])) #nota{bottom:auto;top:52px;max-width:min(560px,calc(100vw - 24px))}@media (max-width:820px){#nota{left:8px;right:8px;max-width:none;min-width:0;bottom:6px}}
 </style>
 </head>
 <body>
@@ -748,5 +749,6 @@ T3=T;load3=load;init3=()=>(R=R||init());$('b3d').onclick=()=>{T.hidden=false;$('
 $('t3x').onclick=()=>{T.hidden=true};
 })();
 </script>
+<div id="nota" role="note"><b>Nota técnica:</b> esta versão de isometria e volumetria foi elaborada com base em registros fotográficos convencionais da vistoria, sem utilização do sistema de captura 360°, que adota outra metodologia de levantamento e detalhamento sistêmico.</div>
 </body>
 </html>
