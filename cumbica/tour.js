@@ -180,8 +180,8 @@ function next(){const s=stops[cur];if(si+1<s.slides.length)go(cur,si+1);else roo
 function play(){playing=true;el('tvplay').textContent='⏸ Pausar';slideT=performance.now();const sl=stops[cur].slides[si];if(sl.v)el('tvv').play().catch(()=>{})}
 function stop(){if(!playing)return;playing=false;el('tvplay').textContent='▶ Tour automático';el('tvbar').style.width='0'}
 function close(){stop();cancelAnimationFrame(raf);raf=0;el('tvv').pause();E.hidden=true;document.body.classList.remove('tvon');el('drawer').style.zIndex=''}
-function open(sheet,room_,auto){if(!stops)build();if(!stops.length)return;
+function open(sheet,room_,auto,foto){if(!stops)build();if(!stops.length)return;
  load3(()=>{if(!built){dom();gl();built=true}E.hidden=false;E.classList.remove('clean');document.body.classList.add('tvon');size();T0=performance.now();lastIn=-1e9;
-  let i=sheet?stops.findIndex(s=>s.sheet===sheet&&s.room===room_):0;if(i<0)i=0;slots.forEach(s=>s.ok=false);tr=null;if(!raf)raf=requestAnimationFrame(frame);room(i);if(auto)play()})}
+  let i=sheet?stops.findIndex(s=>s.sheet===sheet&&s.room===room_):0;if(i<0)i=0;slots.forEach(s=>s.ok=false);tr=null;if(!raf)raf=requestAnimationFrame(frame);room(i,foto?Math.max(0,stops[i].slides.findIndex(x=>x.f===foto)):0);if(auto)play()})}
 window.TourV={open,has:(sh,r)=>{if(!stops)build();return stops.some(s=>s.sheet===sh&&s.room===r)},start:()=>open(null,null,true),close};
 })();
