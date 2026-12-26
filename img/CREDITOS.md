@@ -1,6 +1,6 @@
 # Créditos das imagens
 
-Todas em licença CC0 (domínio público): uso comercial livre, sem atribuição obrigatória. Créditos listados por cortesia.
+As imagens da tabela estão em licença CC0 (domínio público): uso comercial livre, sem atribuição obrigatória. Créditos listados por cortesia.
 
 | Arquivo | Autor | Banco | Licença | Origem |
 |---|---|---|---|---|
@@ -15,3 +15,5 @@ Todas em licença CC0 (domínio público): uso comercial livre, sem atribuição
 | fachada.jpg | Mike Moloney | StockSnap | CC0 | https://stocksnap.io/photo/aerial-aerialphoto-SV1SXFMWQU |
 | galpao.jpg | não informado | rawpixel | CC0 | https://www.rawpixel.com/image/5920634/photo-image-public-domain-interior-free |
 | panorama.jpg | Greg Zaal | Poly Haven | CC0 | https://polyhaven.com/a/hotel_room |
+
+drone-aerea.jpg é foto própria da Rudma (não é CC0).
